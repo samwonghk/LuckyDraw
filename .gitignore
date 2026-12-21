@@ -1,0 +1,3 @@
+node_modules/
+.lucky-draw-state.json
+.lucky-draw-state.json.tmp
