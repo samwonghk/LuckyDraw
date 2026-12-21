@@ -6,7 +6,7 @@ const { WebSocket, WebSocketServer } = require("ws");
 
 const port = Number(process.env.PORT) || 3000;
 const pagePath = path.join(__dirname, "luckydraw.html");
-const statePath = path.join(__dirname, ".lucky-draw-state.json");
+const statePath = path.join(__dirname, "data/.lucky-draw-state.json");
 const defaultState = {
   title: "Ready, set, spin!",
   items: [

@@ -4,11 +4,13 @@ services:
       context: ./
       network: host
       dockerfile: Dockerfile
-    image: "lucky-draw:1.0.0"
+    image: "lucky-draw:1.0.3"
     user: "node"
     working_dir: /home/node/app
     environment:
       - NODE_ENV=production
+    volumes:
+      - ./data:/home/node/app/data
     ports:
       - "8888:3000"
     command: "npm start"
