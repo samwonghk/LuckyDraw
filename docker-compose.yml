@@ -1,0 +1,16 @@
+services:
+  lucky-draw:
+    build:
+      context: ./
+      network: host
+      dockerfile: Dockerfile
+    image: "lucky-draw:1.0.0"
+    user: "node"
+    working_dir: /home/node/app
+    environment:
+      - NODE_ENV=production
+    ports:
+      - "8888:3000"
+    command: "npm start"
+
+  
