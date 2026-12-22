@@ -2,6 +2,10 @@
 
 The app synchronizes its title, draw items, spins, and result dialog through a single Node.js WebSocket server.
 
+## Run offline
+
+For a standalone version, open `luckydraw.html` directly in any modern browser (for example, double-click the file). No server, installation, or internet connection is required. In offline mode, changes are saved in that browser on that device and are not synchronized with other clients.
+
 ## Run locally
 
 ```sh
